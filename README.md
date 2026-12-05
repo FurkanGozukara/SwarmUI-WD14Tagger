@@ -1,5 +1,7 @@
 # SwarmUI WD14 Tagger Extension
 
+**Full guide, chapter notes and transcript on furkangozukara.com:** [SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/) · [SwarmUI Update Log: LTX 2.5 Presets, MiniMax H3 Continuation & More](https://furkangozukara.com/apps/swarmui-update-log-ltx-2-5-presets-minimax-h3-continuation-more/)
+
 A [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI) extension that adds automatic image tagging using HuggingFace-hosted booru taggers, including models from [SmilingWolf](https://huggingface.co/SmilingWolf), [deepghs](https://huggingface.co/deepghs), [fancyfeast](https://huggingface.co/fancyfeast), [Camais03](https://huggingface.co/Camais03), and [lodestones](https://huggingface.co/lodestones).
 
 Generate tags from any image in the viewer with one click, or use the `<wd14tagger>` prompt tag to auto-tag at generation time.
